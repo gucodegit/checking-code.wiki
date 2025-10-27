@@ -8,4 +8,4 @@
 
 [Требования к проекту "Модуль отправки уведомлений"](https://github.com/gucodegit/checking-code/wiki/requirements%E2%80%90notification)
 
-Требования к проекту "Frontend для модулей"
+[Требования к проекту "Frontend для модулей"](https://github.com/gucodegit/checking-code/wiki/requirements%E2%80%90frontend)
