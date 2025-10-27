@@ -6,6 +6,6 @@
 
 [Требования к проекту "Модуль проверки на плагиат"](https://github.com/gucodegit/checking-code/wiki/requirements%E2%80%90plagiarism)
 
-Требования к проекту "Модуль отправки уведомлений"
+[Требования к проекту "Модуль отправки уведомлений"](https://github.com/gucodegit/checking-code/wiki/requirements%E2%80%90notification)
 
 Требования к проекту "Frontend для модулей"
