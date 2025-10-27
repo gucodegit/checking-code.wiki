@@ -2,7 +2,7 @@
 
 [Требования к модулю для работы с базой данных вуза](https://github.com/gucodegit/checking-code/wiki/requirements%E2%80%90edudb)
 
-Требования к проекту "Модуль проверки заданий"
+[Требования к проекту "Модуль проверки заданий"](https://github.com/gucodegit/checking-code/wiki/requirements%E2%80%90checking)
 
 Требования к проекту "Модуль проверки на плагиат"
 
