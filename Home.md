@@ -1,4 +1,4 @@
-## Список требований и задач
+## Списки требований и задач
 
 [Требования к модулю для работы с базой данных вуза](https://github.com/gucodegit/checking-code/wiki/requirements%E2%80%90edudb)
 
