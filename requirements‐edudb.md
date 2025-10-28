@@ -56,7 +56,6 @@
 
 <details>
 <summary>📖 Детализация задач для серверной части (развернуть)</summary>
-
 ## DB01: CRUD для занятий
 - [ ] PUT /lessons/{id} - обновление занятия
 - [ ] DELETE /lessons/{id} - удаление занятия
@@ -82,5 +81,9 @@
 
 <details>
 <summary>📖 Детализация задач для клиентской части (развернуть)</summary>
+## DB01: CRUD для занятий
+- [ ] PUT /lessons/{id} - обновление занятия
+- [ ] DELETE /lessons/{id} - удаление занятия
+- [ ] PATCH /lessons/{id} - частичное обновление
 
 </details>
